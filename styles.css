@@ -10,7 +10,6 @@
   --accent-hover: #7f2916;
   --on-dark: #ffffff;
   --soft-dark-text: #d7dfd4;
-  --map-road: #d4dace;
   /* Local font stacks only. Headings, body and small shop-sign lettering. */
   --heading: "Barlow Condensed", "Arial Narrow", "Franklin Gothic Medium", Arial, sans-serif;
   --body: "DM Sans", system-ui, sans-serif;
@@ -66,10 +65,8 @@ h1 em { display: block; color: var(--accent); font-style: normal; }
 .trust ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem .9rem; list-style: none; padding: 1.15rem 0; }
 .trust li { display: flex; align-items: center; gap: .6rem; font-size: .83rem; font-weight: 650; line-height: 1.3; }
 .trust .icon { width: 1.55rem; height: 1.55rem; color: var(--soft-dark-text); }
-.trust small { display: block; font-size: .68rem; font-weight: 500; color: var(--soft-dark-text); }
 .section { padding-block: clamp(2.8rem, 6vw, 5rem); }
 .band { background: var(--band); border-block: 1px solid var(--line); }
-.intro { margin: -.6rem 0 1.5rem; color: var(--muted); }
 .service-grid, .gallery, .review-grid, .visit { display: grid; gap: .9rem; }
 .service-grid article, .review-grid figure { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 1.3rem; }
 .service-grid article { display: grid; grid-template-columns: 2rem 1fr; gap: .4rem .65rem; align-content: start; }
@@ -82,7 +79,6 @@ h1 em { display: block; color: var(--accent); font-style: normal; }
 .review-grid figure { display: flex; flex-direction: column; gap: .75rem; }
 .stars { color: var(--accent); letter-spacing: .12em; }
 .review-grid figcaption { margin-top: auto; }
-#review-note { display: inline-block; color: var(--muted); margin: .5rem; }
 .visit { gap: 1.8rem; }
 table { border-collapse: collapse; width: 100%; align-self: start; }
 caption, address strong, footer p strong { font: 750 1.22rem/1.4 var(--heading); }
@@ -94,15 +90,12 @@ td { text-align: right; }
 address { font-style: normal; }
 .visit address { margin: .95rem 0; }
 .map {
-  display: grid; justify-items: center; align-content: center; gap: .2rem;
-  min-height: 8rem; aspect-ratio: 3.3; border: 1px solid var(--line);
-  background-color: var(--map-road);
-  background-image: linear-gradient(30deg, transparent 44%, var(--surface) 44% 47%, transparent 47%),
-    repeating-linear-gradient(105deg, transparent 0 65px, var(--paper) 65px 73px),
-    repeating-linear-gradient(15deg, transparent 0 45px, var(--paper) 45px 50px);
+  display: block;
+  width: 100%;
+  height: clamp(14rem, 35vw, 20rem);
+  border: 1px solid var(--line);
+  border-radius: 5px;
 }
-.map .icon { width: 2rem; height: 2rem; color: var(--accent); fill: var(--paper); }
-.map span { background: var(--paper); padding: .15rem .5rem; font: 650 .76rem/1.4 var(--label); }
 footer { color: var(--on-dark); background: var(--ink); padding: 2.2rem 0 calc(6.5rem + env(safe-area-inset-bottom)); }
 .footer-inner { display: grid; gap: 1.4rem; }
 .footer-inner small { color: var(--soft-dark-text); }
