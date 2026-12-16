@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 0 360 270">
+  <title>Handheld diagnostic reader and cable</title>
+  <defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 6 0" stroke="#7a8b80" stroke-width="1"/></pattern></defs>
+  <rect width="360" height="270" fill="#dce1d4"/>
+  <path d="M0 170 360 134v136H0Z" fill="#bec8b9"/>
+  <path d="m0 210 360-44m-278 93 268-40" fill="none" stroke="#a5b2a3"/>
+  <ellipse cx="180" cy="223" rx="134" ry="13" fill="#adbaab"/>
+  <g stroke="#34484b" fill="#a3b1a3" stroke-width="3" stroke-linejoin="round"><path d="M177 50c-7-47 55-37 70-8s39 31 53 3" stroke-width="8" fill="none"/><g transform="rotate(8 175 144)"><rect x="105" y="45" width="132" height="187" rx="17" fill="#4c6161"/><rect x="119" y="61" width="104" height="86" rx="4" fill="#c9d4bd"/><path d="M127 111h17l9-22 11 39 10-30 9 13h31" fill="none"/><rect x="129" y="162" width="42" height="13" rx="6" fill="#abb9a9"/><circle cx="196" cy="176" r="14" fill="#a5b2a4"/><path d="M128 198h85m-85 8h70" stroke="#86998f"/></g></g>
+</svg>
