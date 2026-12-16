@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 0 360 270">
+  <title>Oil can and filter on a workbench</title>
+  <defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 6 0" stroke="#7a8b80" stroke-width="1"/></pattern></defs>
+  <rect width="360" height="270" fill="#dce1d4"/>
+  <path d="M0 170 360 134v136H0Z" fill="#bec8b9"/>
+  <path d="m0 210 360-44m-278 93 268-40" fill="none" stroke="#a5b2a3"/>
+  <ellipse cx="180" cy="223" rx="134" ry="13" fill="#adbaab"/>
+  <g stroke="#34484b" fill="#a3b1a3" stroke-width="3" stroke-linejoin="round"><path d="m72 128 16-20h59l28 26v78H73Z" fill="#85978e"/><rect x="95" y="91" width="42" height="20" fill="#c4ccbf"/><path d="M147 127q63-25 54 19l-28 16v-15l14-9q8-12-31 2Z" fill="#bdc6b8"/><path d="m74 142-29-40-29-5 5-8 39 4 29 38" fill="#718780"/><path d="M79 154h88v41H79Z" fill="url(#h)"/><path d="M221 151q32-19 68 0v67q-30 18-68 0Z" fill="#8c9e93"/><ellipse cx="255" cy="151" rx="34" ry="11" fill="#dce0d1"/><ellipse cx="255" cy="151" rx="12" ry="5"/><path d="M230 164v48m10-45v48m11-47v49m11-49v48m11-50v47m9-52v46"/></g>
+</svg>

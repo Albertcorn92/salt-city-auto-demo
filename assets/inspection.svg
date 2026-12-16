@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 0 360 270">
+  <title>Inspection clipboard on the workbench</title>
+  <defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 6 0" stroke="#7a8b80" stroke-width="1"/></pattern></defs>
+  <rect width="360" height="270" fill="#dce1d4"/>
+  <path d="M0 170 360 134v136H0Z" fill="#bec8b9"/>
+  <path d="m0 210 360-44m-278 93 268-40" fill="none" stroke="#a5b2a3"/>
+  <ellipse cx="180" cy="223" rx="134" ry="13" fill="#adbaab"/>
+  <g stroke="#34484b" fill="#a3b1a3" stroke-width="3" stroke-linejoin="round"><g transform="rotate(-9 165 140)"><rect x="82" y="35" width="141" height="204" rx="6" fill="#74897e"/><path d="M92 47h122v179H92Z" fill="#e9e9d9"/><rect x="118" y="28" width="69" height="23" rx="7" fill="#9eada1"/><path d="M105 79h14v14h-14Zm29 2h59m-59 9h40" fill="none"/><path d="m107 84 5 5 10-13" fill="none"/><path d="M105 111h14v14h-14Zm29 2h59m-59 9h40" fill="none"/><path d="m107 116 5 5 10-13" fill="none"/><path d="M105 143h14v14h-14Zm29 2h59m-59 9h40" fill="none"/><path d="m107 148 5 5 10-13" fill="none"/><path d="M105 175h14v14h-14Zm29 2h59m-59 9h40" fill="none"/><path d="m107 180 5 5 10-13" fill="none"/></g><path d="m244 204 29-130 7 2-29 131-6 7Z" fill="#657970"/></g>
+</svg>
